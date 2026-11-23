@@ -25,7 +25,7 @@ public class SocialLoginSuccessHandler implements AuthenticationSuccessHandler {
     @Override
     public void onAuthenticationSuccess(@NonNull HttpServletRequest request,
                                         HttpServletResponse response,
-                                        @NonNull Authentication authentication) throws IOException, ServletException {
+                                        @NonNull Authentication authentication) throws IOException {
 
         OAuth2AuthenticationToken login = (OAuth2AuthenticationToken) authentication;
         // "github" or "google", the name we gave the login in application.properties.
